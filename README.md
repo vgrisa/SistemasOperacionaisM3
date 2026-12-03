@@ -1,7 +1,5 @@
 # M3 — Mini-sistema de arquivos em memória (em C)
 
-[![Repositório: github.com/vgrisa/SistemasOperacionaisM3](https://img.shields.io/badge/Reposit%C3%B3rio-github.com%2Fvgrisa%2FSistemasOperacionaisM3-ffeb3b?style=for-the-badge&labelColor=ffeb3b)](https://github.com/vgrisa/SistemasOperacionaisM3)
-
 > O segundo trabalho da M3 (arquivos abertos e acesso concorrente, em C++) está em [`trab2/`](trab2/).
 
 Simulador de um sistema de arquivos Unix-like que roda **inteiro em memória**. Ele tem:
